@@ -1,0 +1,291 @@
+@media (max-width: 992px) {
+.main-nav .container {
+    padding-block: 0px !important;
+}
+.main-nav {
+    padding: 16px 24px !important;
+}
+.navbar-nav li {
+    padding-block: 8px !important;
+    margin-bottom: 16px !important;
+}
+.nav-right .nav-btn{
+    width: 100% !important;
+}
+    
+
+.hero-section {
+    padding-block: 120px 64px !important;
+}
+  .hero-section .parent {
+  flex-direction: column;
+}
+.hero-section .parent .left-hero {
+  width: 100%;
+  text-align: center;
+}
+.hero-section .parent .right-hero {
+  display: flex;
+  width: 100%;
+  text-align: center;
+  justify-content: center;
+}
+.hero-section .parent .left-hero .left-btns {
+ justify-content: center;
+}
+/*.////////////////////////////////////// our section */
+.carousel-inner .carousel-item {
+  height: 100%;
+}
+/* ./////////////////////////////////////////////////////////// */
+.slide-track{
+    display: flex;
+    gap: 20px;
+    width: max-content;
+    animation: scroll 50s linear infinite !important;
+}
+
+.slide-track img{
+    width: 96px;
+    height: 96px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+@keyframes scroll{
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-50%);
+    }
+}
+.slide-2 {
+    animation: scroll-2 50s linear infinite !important;
+}
+    @keyframes scroll-2{
+    from{
+        transform: translateX(-50%);
+    }
+    to{
+        transform: translateX(0);
+    }
+    }
+    .main-card,
+    .main-pic {
+        height: 250px;
+    }
+
+    .main-card h3{
+        font-size:18px !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-section .left-hero h1,
+    .hero-section .left-hero span {    
+        font-size: 32px !important;
+        font-weight: 700 !important;
+    }
+    .hero-section .left-hero p {
+        font-size: 12px !important;
+        font-weight: 400 !important;
+    }
+    .left-btns button {
+        font-size: 12px !important;
+        padding: 10.5px 21px !important;
+    }
+    .right-hero {
+        max-height: 224px !important;
+    }
+    .right-hero .inner-right-hero {
+        max-height: 224px !important;
+    }
+    .right-hero .badge {
+        padding: 14px !important;
+    }
+    .right-hero .badge img {
+        width: 20px !important;
+        height: 17px !important;
+    }
+    .badge .inner-badge {
+        gap: 10.5px !important;
+    }
+    .badge .inner-badge .right-inner-badge .rp-1 {
+        font-size: 10.5px !important;
+    }
+    .badge .inner-badge .right-inner-badge .rp-2 {
+        font-size: 15.75px !important;
+    }
+    .badge {
+    border: 1px solid #364153;
+    left: -20px !important;
+    bottom: -25px !important;
+    }
+
+    /*.///////////////////////////////////// our section  */
+    body .our-section {
+        padding-block: 56px 56px !important;
+    }
+    
+    .main-header .line-1 {
+        font-size: 12.25px !important;
+        font-weight: 700 !important;
+    }
+    
+    .main-header .line-1::before ,
+    .main-header .line-1::after {
+        width: 28px !important;
+    }
+    .main-header h2 {
+        font-size: 26.25px !important;
+        font-weight: 700 !important;
+    }
+    .our-lower .view-all-btn {
+        width: 100% !important;
+        padding: 10.5px 21px !important;
+        font-size: 12.25px !important;
+        font-weight: 700 !important;
+    }
+    /*.///////////////////////////////////// more section  */
+    body .more-section {
+        padding-block: 56px 42px !important;
+    }
+    .more-header .line-1::before, 
+    .more-header .line-1::after{
+    width: 28px !important;
+    }
+    .more-header {
+        margin-bottom: 42px !important;
+    }
+    .more-header .line-1 {
+        font-size: 12.25px !important;
+        font-weight: 700 !important;
+        margin-bottom: 14px !important;
+    }
+    .more-header h2 {
+        font-size: 21px !important;
+        font-weight: 700 !important;
+        margin-bottom: 7px !important;
+    }
+    .more-header p:not(.line-1),
+    .more-header span {
+        font-size: 21px !important;
+        font-weight: 700 !important;
+    }
+    .row.row-cols-2{
+        --bs-gutter-x:1rem;
+        --bs-gutter-y:1rem;
+    }
+
+    .main-card,
+    .main-pic{
+        height:180px;
+    }
+
+    .pc-icon{
+        width:55px;
+        height:55px;
+    }
+
+    .main-card h3{
+        font-size:16px !important;
+        line-height:1.4;
+    }
+
+
+    body .scrolling-section {
+        padding-block: 70px !important;
+    }
+    .slide-track img{
+    width: 84px !important;
+    height: 84px !important;
+    }
+    .slide-track{
+    animation: scroll 80s linear infinite !important;
+    }
+    .slide-2 {
+    animation: scroll-2 80s linear infinite !important;
+    }
+    .scrolling-section {
+    background-image: radial-gradient(#d4ff00 5%,transparent 95%) !important;
+    }
+
+    /*.///////////////////////////////////////////// best section  */
+    body .best-section {
+        padding-block: 84px !important;
+    }
+    .best-header .line-1::before{
+    content: '';
+    margin-right: 16px;
+    display: block;
+    width: 64px !important;
+    height: 2px;
+    background-image: linear-gradient(to right, transparent 0%, #cbfe1c 50%, #cbfe1c 100%);
+    }
+    .best-header .line-1::after {
+        content: '';
+        margin-left: 16px;
+        display: block;
+        width: 64px !important;
+        height: 2px;
+        background-image: linear-gradient(to left, transparent 0%, #cbfe1c 50%, #cbfe1c 100%);
+    }
+    .get-header .line-1 {
+        font-weight: 700 !important;
+    }
+    .get-header h2 {
+        font-size: 42px !important;
+        font-weight: 700 !important;
+    }
+    .get-section .get-header .line-3 {
+        font-size: 18px !important;
+        font-weight: 400 !important;
+        text-align: center !important;
+    }
+    .main-line{
+        margin-bottom: 28px !important;
+    }
+    .inner-main-line {
+        margin-bottom: 21px !important;
+    }
+    .inner-main-line h3 {
+        font-size: 17.5px !important;
+        font-weight: 700 !important;
+    }
+    .inner-main-line p {
+        font-size: 14px !important;
+        font-weight: 400 !important;
+    }
+    .join-card  h3 {
+        font-size: 21px !important;
+        font-weight: 700 !important;
+    }
+    .join-card  p {
+        font-size: 14px !important;
+        font-weight: 400 !important;
+    }
+    .get-section form input,
+    .get-section form textarea {
+        padding: 10.5px 14px !important;
+    }
+    body .footer-section {
+        padding-block: 42px 42px !important;
+    }
+    footer .first-col {
+        margin-bottom: 28px !important;
+    }
+    .footer-section .privacy p {
+        font-size: 14px !important;
+        font-weight: 400 !important;
+        margin-bottom: 14px !important;
+    } 
+
+
+
+     .footer-section .privacy a {
+        font-size: 14px !important;
+        font-weight: 400 !important;
+        margin-right: 12px !important;
+    }
+}
